@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>樱下笔记</title>
+    <title>xunrou 的个人博客</title>
     <link>https://xunrou886.github.io/</link>
     <description>xunrou 的学习笔记与项目实践</description>
     <language>zh-CN</language>
     <atom:link href="https://xunrou886.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>樱下笔记项目全流程</title>
+      <title>个人博客项目全流程</title>
       <link>https://xunrou886.github.io/#note/2</link>
       <guid>https://xunrou886.github.io/#note/2</guid>
       <description>从静态博客到全栈应用，按步骤理解登录、写笔记、SQLite 保存和 GitHub Pages 发布。</description>
